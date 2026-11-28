@@ -5,8 +5,18 @@
     "port": 25565
   },
   "launcher": {
-    "version": "0.2.0",
-    "url": "https://github.com/gleykerhernandez-boop/olympo-mods/releases/latest"
+    "version": "0.3.0",
+    "url": "https://github.com/gleykerhernandez-boop/olympo-mods/releases/download/v0.3.0/Olympo-Launcher-Portable.exe",
+    "sha256": "3258c61f1b0cee03f396ec0e1322dff336868eb3260b9db8ceee5cc105cd6c79",
+    "size": 73869668,
+    "mandatory": false,
+    "notes": [
+      "Nuevo diseño del launcher con menú lateral",
+      "Mi personaje: cambio de skin y de nombre visible",
+      "Optimizador con perfiles reales y reversibles",
+      "Gestor de mods con copias de seguridad",
+      "Actualizaciones automáticas del launcher"
+    ]
   },
   "maintenance": "",
   "news": [

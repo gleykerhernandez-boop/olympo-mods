@@ -26,7 +26,7 @@
       "text": "El Olimpo abre sus puertas. Elige tu skin divina en MI PERSONAJE."
     }
   ],
-  "version": "2026-12-07T04:26:04.646Z",
+  "version": "2026-12-07T04:36:54.827Z",
   "loaderVersion": "21.1.264",
   "clean": [
     "mods"
@@ -117,8 +117,8 @@
       "size": 1240856
     },
     {
-      "path": "mods/olympo_legends-0.1.1-valk.jar",
-      "url": "https://raw.githubusercontent.com/gleykerhernandez-boop/olympo-mods/main/cliente/mods/olympo_legends-0.1.1-valk.jar",
+      "path": "mods/olympo_legends-0.1.1-valk2.jar",
+      "url": "https://raw.githubusercontent.com/gleykerhernandez-boop/olympo-mods/main/cliente/mods/olympo_legends-0.1.1-valk2.jar",
       "sha1": "243a4981f7a02aa50f12d7c0874b748890068c94",
       "size": 1306644
     },
